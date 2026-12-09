@@ -16,7 +16,7 @@ import { join } from "node:path";
 // reclaim that flips the structure bullish again, while a mere intraday wick
 // through $60 is noise — the call therefore dies on a close, never on a touch.
 const ENTRY =
-  "SOL 24h low $55.28 — hawkish FOMC sweeps the Dec 6 low $56.49 into the $55.2x liquidation pocket; invalid on a 4H close above $60.00.";
+  "SOL 24h low $55.28 \u2014 hawkish FOMC sweeps the Dec 6 low $56.49 into the $55.2x liquidation pocket; invalid on a 4H close above $60.00.";
 
 if (ENTRY.length < 1 || ENTRY.length > 200) {
   throw new Error(`entry length ${ENTRY.length} outside 1-200 chars`);
